@@ -32,12 +32,13 @@ Cadaverous Armor + Bracers of the Eclipse
 **How do I compare stats for PvE raiding?**
 You should use the #dps-spreadsheets because the stat weights change depending on your gear/buffs/group composition/etc.
 If you don't want to/can't use use the DPS spreadsheet, here are some example stat weights that are fairly average across the board that will work for most people in most situations:
-```Dynamic stat weight (EAP)	
+
+`Dynamic stat weight (EAP)	
 AP         1.00
 Agility	   1.75
 Strength   1.00
 Crit	   22.00
-Hit	   18.00```
+Hit	   18.00`
 
 
 
